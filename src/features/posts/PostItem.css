@@ -1,0 +1,42 @@
+.post{
+    display: flex;
+    background-color: #222;
+    color: white;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    min-height: 150px;
+}
+
+.vote-bar{
+    display: flex;
+    flex-direction: center;
+    justify-content: space-between;
+    padding: 1rem 0.5rem;
+    background-color: #333;
+    border-radius: 10px 0 0 10px;
+}
+
+.vote-bar button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: white;
+    cursor: pointer;
+}
+
+.post-content{
+    flex-grow: 1;
+    padding-left: 1rem;
+}
+
+.thumbnail{
+    max-width: 100%;
+    border-radius: 5px;
+    margin-top: 0.5rem;
+}
+
+.post-link {
+    text-decoration: none;
+    color: inherit;
+}

@@ -1,0 +1,94 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5em 1rem;
+    background-color: #1a1a1a;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar__icon{
+    font-size: 1.5em;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.navbar__search{
+    flex-grow: 1;
+    margin: 0 1rem;
+    padding: 0.5rem;
+    border-radius: 9999px;
+    border: none;
+    outline: none;
+}
+
+.navbar__clear {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.navbar__clear:hover {
+  color: #fff;
+}
+
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5em 1rem;
+    background-color: var(--background); /* Use CSS variable for background */
+    color: var(--text); /* Use CSS variable for text color */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Navbar icons */
+.navbar__icon {
+    font-size: 1.5em;
+    background: none;
+    border: none;
+    color: var(--text); /* Use CSS variable for text color */
+    cursor: pointer;
+}
+
+/* Search bar */
+.navbar__search {
+    flex-grow: 1;
+    margin: 0 1rem;
+    padding: 0.5rem;
+    border-radius: 9999px;
+    border: none;
+    outline: none;
+}
+
+/* Clear button */
+.navbar__clear {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #aaa;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.navbar__clear:hover {
+    color: #fff;
+}
